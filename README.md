@@ -1,3 +1,9 @@
+
+<img width="500" height="1200" alt="Screenshot_1768917402" src="https://github.com/user-attachments/assets/4ab16d09-727c-4ea8-971f-8c7dc7160c4d" />
+<img width="500" height="1200" alt="Screenshot_1768917406" src="https://github.com/user-attachments/assets/d9ca1c8c-ef01-497e-9bc7-5f5226f7e579" />
+
+
+
 This is a new [**React Native**](https://reactnative.dev) project, bootstrapped using [`@react-native-community/cli`](https://github.com/react-native-community/cli).
 
 # Getting Started
